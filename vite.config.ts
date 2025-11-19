@@ -9,8 +9,6 @@ export default defineConfig({
   css: {
     preprocessorOptions: {
       less: {
-        math: "always", // 启用数学运算
-        relativeUrls: true, // 使用相对路径
         javascriptEnabled: true, // 允许在 Less 中使用 JavaScript 表达式
       },
     },
